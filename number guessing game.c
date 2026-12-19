@@ -4,14 +4,13 @@
 #include <time.h>
 #include <mysql.h>
 
-// Node for singly linked list
 struct Node {
     int guess;
     char hint[30];
     struct Node *next;
 };
 
-// Structure for game score record
+
 struct Score {
     char player_name[50];
     char difficulty[20];
@@ -125,7 +124,7 @@ void addGuess(int guess, char hint[]) {
     }
 }
 
-// Linear search to check duplicate guesses
+
 int searchGuess(int key) {
     struct Node *temp = head;
     while (temp != NULL) {
@@ -154,7 +153,7 @@ void displayGuesses() {
     }
 }
 
-// Bubble sort leaderboard for a specific difficulty mode
+
 void showModeLeaderboard(char level[]) {
     struct Score list[50], temp;
     int i, j, n = 0;
@@ -215,7 +214,6 @@ void displayLeaderboard() {
     }
 }
 
-// Linear search by player name
 void searchPlayer() {
     char search_name[50];
     int i, found = 0;
